@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Política de Privacidad / Privacy Policy — 4 en Raya 3D (Juegos WNR)</title>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background: radial-gradient(circle at top, #17284c 0%, #0a1226 55%, #040710 100%);
+        color: #e2e8f0;
+        line-height: 1.65;
+        padding: 2rem 1rem 4rem;
+      }
+      .container {
+        max-width: 820px;
+        margin: 0 auto;
+        background: rgba(9, 15, 31, 0.92);
+        border: 1px solid rgba(56, 189, 248, 0.28);
+        border-radius: 20px;
+        padding: 2rem;
+        box-shadow: 0 20px 44px rgba(0, 0, 0, 0.5);
+      }
+      header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        border-bottom: 1px solid rgba(56, 189, 248, 0.22);
+        padding-bottom: 1rem;
+        margin-bottom: 1.5rem;
+      }
+      h1 {
+        margin: 0;
+        font-size: 1.55rem;
+        color: #34d399;
+      }
+      h2 {
+        color: #38bdf8;
+        font-size: 1.12rem;
+        margin-top: 1.75rem;
+      }
+      a {
+        color: #38bdf8;
+      }
+      .lang-nav a {
+        display: inline-block;
+        padding: 0.35rem 0.85rem;
+        border-radius: 999px;
+        border: 1px solid rgba(52, 211, 153, 0.4);
+        background: rgba(16, 185, 129, 0.14);
+        color: #a7f3d0;
+        text-decoration: none;
+        font-size: 0.85rem;
+        font-weight: 700;
+        margin-left: 0.4rem;
+      }
+      .meta {
+        font-size: 0.88rem;
+        color: #94a3b8;
+        margin-top: 0.3rem;
+      }
+      .card {
+        background: rgba(0, 0, 0, 0.32);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 12px;
+        padding: 1rem 1.25rem;
+        margin: 1rem 0;
+      }
+      hr {
+        border: none;
+        border-top: 1px solid rgba(56, 189, 248, 0.22);
+        margin: 2.5rem 0;
+      }
+      ul {
+        padding-left: 1.25rem;
+      }
+      code {
+        background: rgba(148, 163, 184, 0.14);
+        padding: 0.1rem 0.35rem;
+        border-radius: 6px;
+        font-size: 0.9em;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <div>
+          <h1>4 en Raya 3D — Política de Privacidad / Privacy Policy</h1>
+          <div class="meta">
+            Aplicación / App: <strong>4 en Raya 3D</strong> (<code>com.wnr.cuatroenraya3d</code>) ·
+            Desarrollador / Developer: <strong>Wladimir Naranjo — Juegos WNR</strong> ·
+            Actualización / Updated: 2026
+          </div>
+        </div>
+        <nav class="lang-nav">
+          <a href="#es">Español</a>
+          <a href="#en">English</a>
+        </nav>
+      </header>
+
+      <!-- ================= ESPAÑOL ================= -->
+      <section id="es">
+        <h2>1. Resumen de Privacidad (Español)</h2>
+        <div class="card">
+          <strong>4 en Raya 3D</strong> es un juego de estrategia tridimensional diseñado para funcionar
+          <strong>100 % sin conexión a internet (offline) y sin cuentas de usuario</strong>.
+          <strong>Juegos WNR</strong> no recopila, almacena, vende ni comparte datos personales,
+          identificadores publicitarios ni telemetría con terceros.
+        </div>
+
+        <h2>2. Almacenamiento Local en el Dispositivo</h2>
+        <p>
+          Tus preferencias de juego (modo <em>Casillas</em> o <em>Caída Libre</em>, nombres y colores de los
+          participantes, nivel de dificultad de la CPU, controles de música y efectos de sonido) así como el estado
+          de tu partida en curso se guardan <strong>exclusivamente en el almacenamiento local</strong> de tu propio
+          dispositivo. La aplicación desactiva explícitamente las cookies y el respaldo automático en la nube
+          (<code>android:allowBackup="false"</code>). Puedes borrar estos datos en cualquier momento borrando los
+          datos de la aplicación en los ajustes del sistema o desinstalándola.
+        </p>
+
+        <h2>3. Modo Multijugador en Red Local (Wi-Fi / Punto de Acceso)</h2>
+        <p>
+          Cuando eliges jugar en el modo opcional <strong>Red Local (Wi-Fi)</strong> con otros teléfonos en la misma
+          red doméstica o punto de acceso (hotspot), la comunicación ocurre de forma directa entre los dispositivos
+          locales mediante el puerto WebSocket local <code>8765</code>, sin utilizar servidores externos ni enviar
+          datos a internet.
+        </p>
+        <ul>
+          <li>
+            Los permisos <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> y
+            <code>ACCESS_WIFI_STATE</code> se utilizan exclusivamente para detectar la dirección IP privada de tu
+            dispositivo en la red Wi-Fi y sincronizar los tableros entre el Anfitrión y los Invitados.
+          </li>
+          <li>
+            La aplicación bloquea el tráfico sin cifrar hacia internet público mediante
+            <code>network_security_config.xml</code> y restringe el cliente WebSocket nativo únicamente a
+            direcciones IP privadas de red local (<code>192.168.x.x</code>, <code>10.x.x.x</code>,
+            <code>172.16-31.x.x</code>).
+          </li>
+          <li>
+            El nombre elegido en la Sala Local se comparte únicamente en memoria con los jugadores presentes en esa
+            sala mientras dura la partida y se descarta al cerrar la sala.
+          </li>
+        </ul>
+
+        <h2>4. Sin Publicidad, Sin Analítica y Sin Rastreadores</h2>
+        <p>
+          <strong>4 en Raya 3D</strong> no integra SDKs de publicidad, herramientas de analítica, seguimiento de
+          ubicación ni recopila información de menores. Es apto para todo público.
+        </p>
+
+        <h2>5. Contacto y Soporte</h2>
+        <p>
+          Si tienes preguntas o solicitudes relacionadas con esta Política de Privacidad, puedes escribirnos a:<br />
+          <strong>Responsable:</strong> Wladimir Naranjo — Juegos WNR<br />
+          <strong>Correo electrónico:</strong>
+          <a href="mailto:andreswnaranjop@gmail.com">andreswnaranjop@gmail.com</a><br />
+          <strong>URL oficial:</strong>
+          <a href="https://chewbias.github.io/4Raya3D/privacy-policy.html" target="_blank" rel="noopener noreferrer">
+            https://chewbias.github.io/4Raya3D/privacy-policy.html
+          </a>
+        </p>
+      </section>
+
+      <hr />
+
+      <!-- ================= ENGLISH ================= -->
+      <section id="en">
+        <h2>1. Privacy Summary (English)</h2>
+        <div class="card">
+          <strong>4 en Raya 3D</strong> is a 3D strategy board game designed to work
+          <strong>100% offline with no user accounts</strong>.
+          <strong>Juegos WNR</strong> does not collect, store, sell, or share personal information,
+          advertising identifiers, or usage analytics with any third party.
+        </div>
+
+        <h2>2. On-Device Local Storage</h2>
+        <p>
+          Your game settings (<em>Casillas</em> or <em>Caída Libre</em> mode, player names and ball colors, CPU
+          difficulty level, music and sound effect toggles) and your in-progress match are stored
+          <strong>exclusively in local on-device storage</strong>. Cookies are disabled and automatic cloud backup
+          is turned off (<code>android:allowBackup="false"</code>). You can remove all stored data at any time by
+          clearing the app data in your device settings or uninstalling the app.
+        </p>
+
+        <h2>3. Local Network Multiplayer (Wi-Fi / Hotspot LAN)</h2>
+        <p>
+          When you choose the optional <strong>Local Network (Wi-Fi)</strong> multiplayer mode with nearby phones on
+          the same Wi-Fi network or mobile hotspot, communication happens directly between local devices over local
+          WebSocket port <code>8765</code> without external servers or internet transmission.
+        </p>
+        <ul>
+          <li>
+            The <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, and
+            <code>ACCESS_WIFI_STATE</code> permissions are used solely to detect your device's private LAN IP
+            address and synchronize game moves between the Host and Guests.
+          </li>
+          <li>
+            Cleartext traffic to the public internet is blocked via <code>network_security_config.xml</code>, and
+            the native WebSocket client only allows connections to private LAN addresses
+            (<code>192.168.x.x</code>, <code>10.x.x.x</code>, <code>172.16-31.x.x</code>).
+          </li>
+          <li>
+            Player nicknames entered for a Local Room are kept only in memory for players in that active room and
+            discarded once the room closes.
+          </li>
+        </ul>
+
+        <h2>4. No Ads, No Analytics, No Tracking</h2>
+        <p>
+          <strong>4 en Raya 3D</strong> contains no advertising SDKs, no third-party analytics, no location
+          tracking, and collects no personal data from children or adults.
+        </p>
+
+        <h2>5. Contact &amp; Support</h2>
+        <p>
+          If you have any questions regarding this Privacy Policy, please contact:<br />
+          <strong>Developer:</strong> Wladimir Naranjo — Juegos WNR<br />
+          <strong>Support &amp; Privacy Email:</strong>
+          <a href="mailto:andreswnaranjop@gmail.com">andreswnaranjop@gmail.com</a><br />
+          <strong>Official Privacy Policy URL:</strong>
+          <a href="https://chewbias.github.io/4Raya3D/privacy-policy.html" target="_blank" rel="noopener noreferrer">
+            https://chewbias.github.io/4Raya3D/privacy-policy.html
+          </a>
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
