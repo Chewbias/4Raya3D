@@ -94,7 +94,7 @@
         <div>
           <h1>4 en Raya 3D — Política de Privacidad / Privacy Policy</h1>
           <div class="meta">
-            Aplicación / App: <strong>4 en Raya 3D</strong> (<code>com.wnr.cuatroenraya3d</code>) ·
+            Aplicación / App: <strong>4 en Raya 3D</strong> (<code>com.Raya4_3D.myapp</code>) ·
             Desarrollador / Developer: <strong>Wladimir Naranjo — Juegos WNR</strong> ·
             Actualización / Updated: 2026
           </div>
@@ -109,52 +109,77 @@
       <section id="es">
         <h2>1. Resumen de Privacidad (Español)</h2>
         <div class="card">
-          <strong>4 en Raya 3D</strong> es un juego de estrategia tridimensional diseñado para funcionar
-          <strong>100 % sin conexión a internet (offline) y sin cuentas de usuario</strong>.
-          <strong>Juegos WNR</strong> no recopila, almacena, vende ni comparte datos personales,
-          identificadores publicitarios ni telemetría con terceros.
+          <strong>4 en Raya 3D</strong> es un juego de estrategia tridimensional que funciona sin cuentas de
+          usuario y puede jugarse completamente sin conexión (offline). <strong>Juegos WNR</strong> no
+          recopila, almacena ni envía tus partidas o datos personales a servidores propios. En la aplicación
+          móvil se muestran anuncios ocasionales mediante <strong>Google AdMob</strong> para sostener el
+          proyecto de forma gratuita.
         </div>
 
         <h2>2. Almacenamiento Local en el Dispositivo</h2>
         <p>
           Tus preferencias de juego (modo <em>Casillas</em> o <em>Caída Libre</em>, nombres y colores de los
-          participantes, nivel de dificultad de la CPU, controles de música y efectos de sonido) así como el estado
-          de tu partida en curso se guardan <strong>exclusivamente en el almacenamiento local</strong> de tu propio
-          dispositivo. La aplicación desactiva explícitamente las cookies y el respaldo automático en la nube
-          (<code>android:allowBackup="false"</code>). Puedes borrar estos datos en cualquier momento borrando los
-          datos de la aplicación en los ajustes del sistema o desinstalándola.
+          participantes, nivel de dificultad de la CPU, controles de música y efectos de sonido) así como el
+          estado de tu partida en curso se guardan <strong>exclusivamente en el almacenamiento local</strong>
+          de tu propio dispositivo. La aplicación desactiva las cookies de navegador y el respaldo automático
+          en la nube (<code>android:allowBackup="false"</code>). Puedes borrar estos datos en cualquier momento
+          eliminando los datos de la aplicación desde los ajustes del sistema o desinstalándola.
         </p>
 
         <h2>3. Modo Multijugador en Red Local (Wi-Fi / Punto de Acceso)</h2>
         <p>
-          Cuando eliges jugar en el modo opcional <strong>Red Local (Wi-Fi)</strong> con otros teléfonos en la misma
-          red doméstica o punto de acceso (hotspot), la comunicación ocurre de forma directa entre los dispositivos
-          locales mediante el puerto WebSocket local <code>8765</code>, sin utilizar servidores externos ni enviar
-          datos a internet.
+          Cuando eliges jugar en el modo opcional <strong>Red Local (Wi-Fi)</strong> con otros teléfonos en la
+          misma red doméstica o punto de acceso (hotspot), la comunicación ocurre de forma directa entre los
+          dispositivos locales mediante el puerto WebSocket local <code>8765</code>, sin pasar por servidores
+          externos ni enviar tus partidas a internet.
         </p>
         <ul>
           <li>
             Los permisos <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> y
-            <code>ACCESS_WIFI_STATE</code> se utilizan exclusivamente para detectar la dirección IP privada de tu
-            dispositivo en la red Wi-Fi y sincronizar los tableros entre el Anfitrión y los Invitados.
+            <code>ACCESS_WIFI_STATE</code> se utilizan para la red local Wi-Fi (detectar la IP privada de la
+            sala y sincronizar jugadas) y para cargar anuncios de Google AdMob cuando hay conexión.
           </li>
           <li>
-            La aplicación bloquea el tráfico sin cifrar hacia internet público mediante
-            <code>network_security_config.xml</code> y restringe el cliente WebSocket nativo únicamente a
-            direcciones IP privadas de red local (<code>192.168.x.x</code>, <code>10.x.x.x</code>,
+            El tráfico sin cifrar hacia internet público está bloqueado mediante
+            <code>network_security_config.xml</code> y el cliente WebSocket nativo solo acepta direcciones IP
+            privadas de red local (<code>192.168.x.x</code>, <code>10.x.x.x</code>,
             <code>172.16-31.x.x</code>).
           </li>
           <li>
-            El nombre elegido en la Sala Local se comparte únicamente en memoria con los jugadores presentes en esa
-            sala mientras dura la partida y se descarta al cerrar la sala.
+            El nombre elegido en la Sala Local se mantiene únicamente en memoria mientras la sala está activa
+            y se descarta al cerrarla.
           </li>
         </ul>
 
-        <h2>4. Sin Publicidad, Sin Analítica y Sin Rastreadores</h2>
+        <h2>4. Publicidad mediante Google AdMob y Consentimiento (UMP)</h2>
         <p>
-          <strong>4 en Raya 3D</strong> no integra SDKs de publicidad, herramientas de analítica, seguimiento de
-          ubicación ni recopila información de menores. Es apto para todo público.
+          La versión móvil de <strong>4 en Raya 3D</strong> utiliza <strong>Google AdMob</strong> para mostrar
+          anuncios intersticiales ocasionales únicamente en pausas naturales al finalizar una partida en modo
+          local (nunca durante una partida activa ni en salas de Red Local). Para prestar y medir estos
+          anuncios, Google AdMob puede recopilar y procesar datos técnicos del dispositivo, tales como:
         </p>
+        <ul>
+          <li>El <strong>identificador de publicidad de Android</strong> (<code>AD_ID</code>).</li>
+          <li>La <strong>dirección IP aproximada</strong> (utilizada para estimar ubicación general y prevención de fraude).</li>
+          <li><strong>Métricas de diagnóstico, rendimiento e interacción con anuncios</strong> (impresiones, clics y estabilidad del SDK).</li>
+        </ul>
+        <p>
+          El tratamiento por parte de Google se rige por la
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidad de Google</a>
+          y por
+          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Cómo utiliza Google la información de sitios o aplicaciones que usan sus servicios</a>.
+        </p>
+        <ul>
+          <li>
+            En regiones aplicables (como el EEE y el Reino Unido), la aplicación presenta el formulario oficial
+            de consentimiento <strong>Google UMP (User Messaging Platform)</strong> antes de inicializar AdMob.
+          </li>
+          <li>
+            Puedes revisar o modificar tus preferencias de consentimiento en cualquier momento desde
+            <strong>Opciones → Privacidad y Anuncios</strong>, o restablecer/limitar tu <code>AD_ID</code> en
+            los ajustes de privacidad de Android.
+          </li>
+        </ul>
 
         <h2>5. Contacto y Soporte</h2>
         <p>
@@ -175,49 +200,74 @@
       <section id="en">
         <h2>1. Privacy Summary (English)</h2>
         <div class="card">
-          <strong>4 en Raya 3D</strong> is a 3D strategy board game designed to work
-          <strong>100% offline with no user accounts</strong>.
-          <strong>Juegos WNR</strong> does not collect, store, sell, or share personal information,
-          advertising identifiers, or usage analytics with any third party.
+          <strong>4 en Raya 3D</strong> is a 3D strategy board game that requires no user accounts and works
+          fully offline. <strong>Juegos WNR</strong> does not collect, store, or transmit your matches or
+          personal data to any proprietary servers. The mobile app displays occasional ads via
+          <strong>Google AdMob</strong> to keep the game free.
         </div>
 
         <h2>2. On-Device Local Storage</h2>
         <p>
           Your game settings (<em>Casillas</em> or <em>Caída Libre</em> mode, player names and ball colors, CPU
           difficulty level, music and sound effect toggles) and your in-progress match are stored
-          <strong>exclusively in local on-device storage</strong>. Cookies are disabled and automatic cloud backup
-          is turned off (<code>android:allowBackup="false"</code>). You can remove all stored data at any time by
-          clearing the app data in your device settings or uninstalling the app.
+          <strong>exclusively in local on-device storage</strong>. Browser cookies are disabled and automatic
+          cloud backup is turned off (<code>android:allowBackup="false"</code>). You can erase all locally
+          stored data at any time by clearing the app data in your device settings or uninstalling the app.
         </p>
 
         <h2>3. Local Network Multiplayer (Wi-Fi / Hotspot LAN)</h2>
         <p>
-          When you choose the optional <strong>Local Network (Wi-Fi)</strong> multiplayer mode with nearby phones on
-          the same Wi-Fi network or mobile hotspot, communication happens directly between local devices over local
-          WebSocket port <code>8765</code> without external servers or internet transmission.
+          When you choose the optional <strong>Local Network (Wi-Fi)</strong> multiplayer mode with nearby
+          phones on the same Wi-Fi network or mobile hotspot, communication happens directly between local
+          devices over local WebSocket port <code>8765</code> without external servers or sending match data to
+          the internet.
         </p>
         <ul>
           <li>
             The <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, and
-            <code>ACCESS_WIFI_STATE</code> permissions are used solely to detect your device's private LAN IP
-            address and synchronize game moves between the Host and Guests.
+            <code>ACCESS_WIFI_STATE</code> permissions are used for local Wi-Fi multiplayer (detecting your
+            private LAN IP and syncing moves) and for loading Google AdMob ads when online.
           </li>
           <li>
-            Cleartext traffic to the public internet is blocked via <code>network_security_config.xml</code>, and
-            the native WebSocket client only allows connections to private LAN addresses
+            Cleartext traffic to the public internet is blocked via <code>network_security_config.xml</code>,
+            and the native WebSocket client only allows private LAN IP addresses
             (<code>192.168.x.x</code>, <code>10.x.x.x</code>, <code>172.16-31.x.x</code>).
           </li>
           <li>
-            Player nicknames entered for a Local Room are kept only in memory for players in that active room and
-            discarded once the room closes.
+            Player nicknames entered for a Local Room are kept only in memory while the room is active and
+            discarded once closed.
           </li>
         </ul>
 
-        <h2>4. No Ads, No Analytics, No Tracking</h2>
+        <h2>4. Advertising via Google AdMob &amp; Consent (UMP)</h2>
         <p>
-          <strong>4 en Raya 3D</strong> contains no advertising SDKs, no third-party analytics, no location
-          tracking, and collects no personal data from children or adults.
+          The mobile version of <strong>4 en Raya 3D</strong> uses <strong>Google AdMob</strong> to display
+          occasional interstitial ads strictly at natural pauses after a local match ends (never during active
+          gameplay or Local Network rooms). To deliver and measure ads, Google AdMob may collect and process
+          technical device data, including:
         </p>
+        <ul>
+          <li>The <strong>Android Advertising ID</strong> (<code>AD_ID</code>).</li>
+          <li><strong>Approximate IP address</strong> (for general region estimation and fraud prevention).</li>
+          <li><strong>Ad diagnostic, performance, and interaction metrics</strong> (impressions, taps, and SDK stability).</li>
+        </ul>
+        <p>
+          Google's processing is governed by the
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+          and
+          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a>.
+        </p>
+        <ul>
+          <li>
+            In applicable regions (such as the EEA and UK), the app presents the official
+            <strong>Google UMP (User Messaging Platform)</strong> consent form before initializing AdMob.
+          </li>
+          <li>
+            You can review or change your consent choices at any time from
+            <strong>Options → Privacy &amp; Ads</strong> (<em>Opciones → Privacidad y Anuncios</em>), or
+            reset/opt out of <code>AD_ID</code> in Android privacy settings.
+          </li>
+        </ul>
 
         <h2>5. Contact &amp; Support</h2>
         <p>
